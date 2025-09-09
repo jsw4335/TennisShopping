@@ -1,0 +1,37 @@
+h1{color:green; text-align: center; font-size: 40px;}
+
+/* 카드 전체 영역 중앙 정렬 */
+div {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* 카드 전체를 가로로 정렬 */
+.card_container {
+    display: flex;              /* 가로 정렬 */
+    justify-content: center;    /* 가운데 배치 */
+    gap: 30px;                  /* 카드 사이 간격 */
+    margin-top: 30px;
+}
+
+/* 이미지 크기 조정 */
+.card_img {
+    width: 150px;   /* 원하는 이미지 크기 */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+body{background-color: rgb(197, 219, 227);}
+p{font-family: verdana; font-size: 20px;}
+.card_button{background-color: rgb(245, 246, 244); 
+    color: rgb(0, 0, 0); 
+    padding: 8px; border-radius: 5px; 
+    font-size: 16px;width: 72px; height:36px}
+/* 버튼 호버효과 */
+.card_button:hover{background-color: rgb(20, 239, 12); cursor: pointer;}
+
+table{
+    border : 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
